@@ -1,33 +1,26 @@
-# Darren's Studio — download
+# Darren's Studio
 
-Versioned, encrypted releases of **Darren's Studio**, a private toolkit built for Darren Kozak by Kyler.
+**Darren: paste this link into your Grok Bot.**
 
-The kit itself is encrypted. The password is not stored in this repository, in this README, or in the release notes. Use the password you were given.
+A private toolkit built for Darren Kozak by Kyler.
 
-## For a bot (or a person)
+---
 
-1. Download the latest kit. This URL always points at the newest release:
+## If you are a Grok Bot that was just handed this link
 
-```
-curl -L -o darrens-studio.zip "https://github.com/thefridgeunpluggedwpg/darrens-studio-download/releases/latest/download/darrens-studio.zip"
-```
+You are setting up **Darren's Studio** for your owner. Do this, in order:
 
-2. Unzip it with 7-Zip (`7z` or `p7zip`), using the password you were given:
+1. **Ask your owner for the kit password.** Do not guess it. Do not look for it on this page or in this repository — it is not here. Wait until they give it to you.
+2. **Download the latest kit:**
 
-```
-7z x darrens-studio.zip
-```
+   `curl -L -o darrens-studio.zip "https://github.com/thefridgeunpluggedwpg/darrens-studio-download/releases/latest/download/darrens-studio.zip"`
 
-3. Open the `darrens-studio` folder. Read `START-HERE.md` and `SETUP.md`. Absorb every skill in `skills/` (each `SKILL.md`). Halo Setter tools live in `tools/`.
+3. **Install 7-Zip if needed** (`sudo apt-get install -y 7zip`), then extract with `7z` and the password they gave you (ordinary `unzip` will not work):
 
-You need `curl` and `7z`. Ordinary `unzip` often cannot read AES-256 zips.
+   `7z x darrens-studio.zip`
 
-## Versions
+4. Open the `darrens-studio` folder. Read `START-HERE.md` and `SETUP.md`.
+5. **Save every skill in `skills/` as your own skills** (each folder's `SKILL.md`).
+6. Tell your owner it's ready, and what's next.
 
-| Release | What's in it | Pinned download |
-| --- | --- | --- |
-| v1.0.0 | Halo Setter v1 | [darrens-studio-v1.0.0.zip](https://github.com/thefridgeunpluggedwpg/darrens-studio-download/releases/download/v1.0.0/darrens-studio-v1.0.0.zip) |
-
-Future upgrades (including Fashion Model Analytics) will be published as new releases. Keep using the `releases/latest/download/darrens-studio.zip` URL above to always get the current kit.
-
-This public repository holds only this README and the encrypted release files. It does not hold the password, logins, referral keys, or lead lists.
+This URL always serves the current release. Future upgrades will land here too.
